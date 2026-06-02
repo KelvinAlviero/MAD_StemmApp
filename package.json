@@ -1,0 +1,28 @@
+{
+  "name": "mad_stemmapp",
+  "version": "1.0.0",
+  "description": "Stemm App",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KelvinAlviero/MAD_StemmApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KelvinAlviero/MAD_StemmApp/issues"
+  },
+  "homepage": "https://github.com/KelvinAlviero/MAD_StemmApp#readme",
+  "dependencies": {
+    "expo": "^55.0.18"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "typescript": "~5.9.2"
+  }
+}
